@@ -1,11 +1,11 @@
 {
   "show": true,
-  "version_name": "20.0.0",
+  "version_name": "20.5.0",
   "force_update": false,
   "title": "New Update Available!",
   "message": "Update to the latest version to enjoy new features and improvements.",
   "button_text": "UPDATE NOW",
   "cancel_button_text": "CLOSE",
-  "action_url": "https://t.me/c/4439719481/197",
+  "action_url": "https://t.me/powermodapks/286",
   "theme": "dark"
 }
